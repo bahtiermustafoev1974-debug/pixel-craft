@@ -1,0 +1,11 @@
+WebStudio sayti
+
+Ishga tushirish: index.html faylini ikki marta bosing (brauzerda ochiladi).
+
+Moslash kerak (index.html va script.js ichida qidiring):
+- TELEGRAM_USERNAME  -> oz Telegram username'ingiz
+- +998000000000      -> telefon raqamingiz
+- info@example.com   -> emailingiz
+
+Narxlar, mijozlar fikri va raqamlar namuna - haqiqiy malumotlar bilan almashtiring.
+Ranglar: style.css boshidagi :root ichida.
