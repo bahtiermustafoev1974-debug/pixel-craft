@@ -60,7 +60,7 @@ $('frm').addEventListener('submit',async e=>{
   $('ok').classList.add('show');$('frm').reset();upd();
  }catch(_){
   er.textContent=m.net;er.classList.add('show');
-  fb.href='https://t.me/narimonv?text='+encodeURIComponent(text);fb.classList.add('show');
+  fb.href='https://t.me/pixelcraft_uzz?text='+encodeURIComponent(text);fb.classList.add('show');
  }finally{btn.disabled=false}
 });
 
