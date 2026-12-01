@@ -9,3 +9,15 @@ Moslash kerak (index.html va script.js ichida qidiring):
 
 Narxlar, mijozlar fikri va raqamlar namuna - haqiqiy malumotlar bilan almashtiring.
 Ranglar: style.css boshidagi :root ichida.
+
+--- YANGI (server bilan ishga tushirish) ---
+1) Node.js 18+ oʻrnating, papkada:  node server.js   -> http://localhost:8080
+2) Buyurtmalar Telegramga tushishi uchun: .env.example ni .env qilib nusxalang,
+   BOT_TOKEN (@BotFather) va CHAT_ID ni yozing. Aks holda buyurtmalar orders.log ga yoziladi.
+3) .env faylini hech kimga bermang va saytga joylamang (server uni internetga bermaydi).
+4) og.png - Telegram/Instagramda havola yuborilganda chiqadigan rasm. Oʻz domeningiz
+   chiqqach, index.html dagi og:image va twitter:image ni toʻliq manzilga almashtiring
+   (masalan https://sizning-domen.uz/og.png).
+5) Ishlarimiz kartalaridagi "Natija" matnini haqiqiy natija bilan almashtiring (script.js, WK).
+
+6) privacy.html - maxfiylik siyosati sahifasi. Buyurtmalar doim orders.log ga ham yoziladi.

@@ -9,6 +9,14 @@
 <meta property="og:title" content="Pixel Craft — Sayt yasash xizmati">
 <meta property="og:description" content="Biznesingiz uchun ajoyib sayt. Paketni tanlang va buyurtma bering.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Pixel Craft","description":"Sayt yasash xizmati: landing, biznes sayt, onlayn doʻkon, web-ilova, Telegram bot","telephone":"+998500024245","areaServed":"UZ","sameAs":["https://t.me/pixelcraft_uzz"]}</script>
+<noscript><style>#pre{display:none!important}.rv{opacity:1!important;transform:none!important}</style></noscript>
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=1">
 <link rel="shortcut icon" type="image/svg+xml" href="favicon.svg?v=1">
 <link rel="apple-touch-icon" href="favicon.svg?v=1">
@@ -175,13 +183,16 @@
 <h2 class="rv">Buyurtma berish</h2>
 <p class="sub rv">Maʼlumotlaringizni qoldiring, siz bilan bogʻlanamiz</p>
 <form id="frm" class="rv">
-<div class="f"><input id="name" required placeholder=" "><label for="name">Ismingiz</label></div>
-<div class="f"><input id="phone" required placeholder=" " inputmode="tel"><label for="phone">Telefon yoki Telegram</label></div>
+<div class="f"><input id="name" name="name" required minlength="2" maxlength="80" autocomplete="name" placeholder=" "><label for="name">Ismingiz</label></div>
+<div class="f"><input id="phone" name="phone" required maxlength="60" autocomplete="tel" placeholder=" " inputmode="tel"><label for="phone">Telefon yoki Telegram</label></div>
 <div class="f"><select id="pkg"><option value="Vizitka sayt|500 000">Vizitka sayt</option><option value="Landing|1 000 000">Landing</option><option value="Portfolio sayt|1 800 000">Portfolio sayt</option><option value="Blog / yangiliklar|2 200 000">Blog / yangiliklar</option><option value="Kafe / restoran|2 500 000">Kafe / restoran</option><option value="Biznes sayt|3 000 000" selected>Biznes sayt</option><option value="Taʼlim / kurs sayti|3 200 000">Taʼlim / kurs sayti</option><option value="Klinika / salon|3 200 000">Klinika / salon</option><option value="Onlayn doʻkon|4 000 000">Onlayn doʻkon</option><option value="Telegram bot + sayt|4 000 000">Telegram bot + sayt</option><option value="Web-ilova|5 000 000">Web-ilova</option><option value="Maxsus loyiha|Kelishilgan">Maxsus loyiha (kelishiladi)</option></select><label>Paket</label></div>
 <div class="sum"><span>Narxi:</span><span id="sum">3 000 000 soʻm</span></div>
-<div class="f"><textarea id="msg" placeholder=" "></textarea><label for="msg">Qanday sayt kerak? (ixtiyoriy)</label></div>
+<div class="f"><textarea id="msg" name="msg" maxlength="1000" placeholder=" "></textarea><label for="msg">Qanday sayt kerak? (ixtiyoriy)</label></div>
+<div class="hp" aria-hidden="true"><input id="web" name="website" tabindex="-1" autocomplete="off"></div>
+<p class="err" id="err" role="alert"></p>
+<a class="btn o fb" id="fb" target="_blank" rel="noopener">✈ Telegramda yuborish</a>
 <button class="btn" type="submit">Buyurtma yuborish →</button>
-<p class="pv">Yuborish orqali maʼlumotlaringizni siz bilan bogʻlanish uchun ishlatishimizga rozilik bildirasiz.</p>
+<p class="pv" id="pvt">Yuborish orqali maʼlumotlaringizni siz bilan bogʻlanish uchun ishlatishimizga rozilik bildirasiz.</p>
 <div class="ok" id="ok">
 <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"/><path d="M28 52l16 16 29-34"/></svg>
 <h3>Rahmat! Buyurtmangiz yuborildi</h3>
@@ -189,7 +200,7 @@
 </div>
 </form>
 </section>
-<footer><div class="mega">Pixel Craft</div><div class="ct"><a href="https://t.me/pixelcraft_uzz">✈ Telegram</a><a href="tel:+998500024245">☎ +998 50 002 42 45</a></div>© 2026 Pixel Craft. Barcha huquqlar himoyalangan.</footer>
+<footer><div class="mega">Pixel Craft</div><div class="ct"><a href="https://t.me/pixelcraft_uzz">✈ Telegram</a><a href="tel:+998500024245">☎ +998 50 002 42 45</a><a href="privacy.html">Maxfiylik siyosati</a></div>© 2026 Pixel Craft. Barcha huquqlar himoyalangan.</footer>
 <a class="tg" href="https://t.me/pixelcraft_uzz" aria-label="Telegram">✈</a>
 <a class="cb" href="https://t.me/pixelcraft_uzz">Savolingiz bormi? Yozing 👋</a>
 <div id="md" class="md"><div class="mc"><button id="mx" aria-label="Yopish">✕</button><h3 id="mt"></h3><div class="mrow"><div><b>Muammo</b><p id="m1"></p></div><div><b>Yechim</b><p id="m2"></p></div><div><b>Natija</b><p id="m3"></p></div></div><a class="btn" href="#zakaz" id="mb">Shunga oʻxshash sayt kerak</a></div></div>

@@ -322,3 +322,11 @@ section h2.rv::before{color:var(--a)}
 #kafolat .card:hover::after{transform:scaleX(1)}
 #kafolat .kic{width:44px;height:44px;border-radius:14px;margin-bottom:14px;background:color-mix(in srgb,var(--fg) 6%,transparent);color:var(--fg);border-color:var(--bd)}
 #kafolat .card:hover .kic{background:var(--a);color:#fff;border-color:var(--a);box-shadow:0 8px 22px -6px #7c5cff88}
+
+/* --- form: honeypot, xato, zaxira tugma --- */
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.err{display:none;color:#ff5d5d;font-size:.9rem;text-align:center;margin:0 0 12px}
+.err.show{display:block}
+.fb{display:none;margin:0 auto 12px;text-align:center}
+.fb.show{display:inline-flex}
+form button[type=submit]:disabled{opacity:.6;cursor:wait}
